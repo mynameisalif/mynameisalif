@@ -24,6 +24,6 @@
 </p>
 
 ## Featured Projects
-- **[Bangkit Capstone Project](https://github.com/mynameisalif/capstone-project-bangkit-2022)** — Machine learning / capstone project exploring end-to-end problem solving and model experimentation.
+- **[Bangkit Capstone Project](https://github.com/mynameisalif/capstone-project-bangkit-2022)** — Cloud Computing / capstone project exploring end-to-end problem solving and model experimentation.
 - **[Node.js CRUD](https://github.com/mynameisalif/nodejs-crud)** — Backend CRUD implementation demonstrating HTTP routing, data handling, and API structure.
 - **[Docker Experiments](https://github.com/mynameisalif/docker-test)** — Containerization setup and environment testing for reproducible application runs.
